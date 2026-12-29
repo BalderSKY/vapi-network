@@ -19,6 +19,7 @@ sentence under it is the summary shown on the
 
 ### Added
 
+- The SDK client exposes `vapi.tasks` for Tasks discovery, posting, proposals and V2 actions with local spend checks.
 - `vapi task post`, local `tasks.post` and the SDK accept a draft request (`--draft`, `draft`). The CLI and MCP tool also accept a category (`--category`, `category`), the same as hire. A draft cannot be funded or have a webhook. If a server publishes the task instead of saving a draft, the client reports an error with the task ID.
 
 ### Changed
